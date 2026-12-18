@@ -39,6 +39,10 @@ IDENTIFIERS = {
         "internet-isolation",
         "non-interactive-execution",
         "technical-enforcement",
+        # TROV 0.2 (girder-sivacor's tro-utils 0.8 switch).
+        "local-input-data",
+        "input-exclusion",
+        "output-exclusion",
     ],
     "procedure": [
         "container-run",
